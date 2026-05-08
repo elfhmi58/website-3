@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>About | adidas</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><img src="logoaddsjpg.jpg"> <span>adidas</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+        </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas | Through Sport, We Have the Power to Change Lives</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:wght@400;700&display=swap');
+        
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1511746315587-9f44b4766565?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .section-title {
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            border-bottom: 5px solid #000;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+
+        .image-box img {
+            width: 100%;
+            border-radius: 4px;
+            box-shadow: 10px 10px 0px #000;
+        }
+
+        /* Video Section */
+        .video-container {
+            position: relative;
+            padding-bottom: 55%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            background: #000;
+            margin-top: 40px;
+        }
+
+        
+           /* Update agar mendukung tag iframe DAN video */
+.video-container iframe, 
+.video-container video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Properti krusial: */
+    object-fit: cover; /* Gunakan 'contain' jika tidak ingin ada bagian video yang terpotong sama sekali */
+}
+        }
+
+        /* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1></h1>
+        <p></p>
+        <img src="sa.jpg" alt="Foto kucing lucu" width="1600" height="1150">
+    </header>
+
+    <div class="container">
+        
+        <!-- Tentang Brand -->
+        <section>
+            <h2 class="section-title">Sejarah & Filosofi</h2>
+            <div class="grid">
+                <div class="text-box">
+                    <p>Didirikan oleh <strong>Adi Dassler</strong> pada tahun 1949 di Jerman, Adidas telah tumbuh dari perusahaan sepatu kecil menjadi ikon global dalam industri olahraga dan gaya hidup.</p>
+                    <p>Filosofi utama Adidas adalah <em>"Through sport, we have the power to change lives."</em> Mereka percaya bahwa olahraga adalah fondasi bagi kesehatan, kebahagiaan, dan kemajuan sosial.</p>
+                    <p>Tiga garis (3-Stripes) yang ikonik bukan sekadar desain, melainkan simbol kualitas dan performa yang telah dipakai oleh atlet-atlet terbaik dunia di panggung Olimpiade dan Piala Dunia.</p>
+                </div>
+                <div class="image-box">
+                    <img src="addsblckburnd.jpg" alt="Sepatu Adidas Klasik">
+                </div>
+            </div>
+        </section>
+
+        <!-- Kategori Produk -->
+        <section>
+            <h2 class="section-title">Inovasi Tanpa Batas</h2>
+            <div class="grid">
+                <div class="image-box" style="order: 2;">
+                    <img src="adzro.png" alt="Adidas Performance">
+                </div>
+                <div class="text-box" style="order: 1;">
+                    <p>Adidas terbagi menjadi beberapa lini utama:</p>
+                    <ul>
+                        <li><strong>Adidas Performance:</strong> Fokus pada perlengkapan atletik tingkat tinggi.</li>
+                        <li><strong>Adidas Originals:</strong> Koleksi <em>lifestyle</em> yang membawa kembali desain klasik (seperti Superstar dan Stan Smith) ke budaya modern.</li>
+                        <li><strong>Adidas Terrex:</strong> Perlengkapan khusus untuk aktivitas luar ruangan (outdoor).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section>
+            <h2 class="section-title">Official Campaign</h2>
+            <p>Saksikan bagaimana Adidas menginspirasi dunia melalui kolaborasi dan teknologi terbaru.</p>
+            <div class="video-container">
+                <!-- Video resmi Adidas (Contoh: "Impossible is Nothing") -->
+                <video loop muted autoplay src="adidas Originals 'Anniversary City Series' Shanghai - size_ exclusive.mp4" frameborder="0" allowfullscreen></video>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="logo-placeholder">/// ADIDAS</div>
+        <p>&copy; 2026 - Eksplorasi Brand Global</p>
+    </footer>
+</body>
+</html>
